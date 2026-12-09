@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GolfOps | Open-source golf analytics | Golf Data Unlocked</title>
-  <meta name="description" content="GolfOps 0.4.0 is an open-source R package for golf capacity, revenue, forecasting, and scenarios. It is research software, not a commercial product.">
+  <title>GolfOps | Golf Data Unlocked</title>
+  <meta name="description" content="GolfOps 0.4.0 is an open-source R package for golf capacity, yield, forecasting, and scenarios. Research software, with published documentation.">
   <link rel="canonical" href="https://golfdataunlocked.com/golfops/">
-  <meta property="og:title" content="GolfOps | Open-source golf analytics">
-  <meta property="og:description" content="An open-source analytical framework for golf capacity, revenue, forecasting, and scenarios. Version 0.4.0. Not a hosted product.">
+  <meta property="og:title" content="GolfOps 0.4.0">
+  <meta property="og:description" content="Open-source analytical software for a golf course. Not a hosted product.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://golfdataunlocked.com/golfops/">
   <meta name="twitter:card" content="summary">
@@ -19,115 +19,68 @@
   <div class="wrap">
     <header class="site-header">
       <a class="brand" href="/">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>
-          <span class="brand-name">Golf Data Unlocked</span>
-          <span class="brand-parent">Data Unlocked LLC</span>
-        </span>
+        <span class="brand-name">Golf Data Unlocked</span>
+        <span class="brand-parent">Data Unlocked LLC</span>
       </a>
-      <details class="menu">
-        <summary>Menu</summary>
-        <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" aria-label="Main">
           <a href="/research/">Research</a>
           <a href="/golfops/" aria-current="page">GolfOps</a>
           <a href="/services/">Engagements</a>
           <a href="/about/">About</a>
           <a href="/contact/">Contact</a>
         </nav>
-      </details>
     </header>
 
     <main id="main">
-      <section class="hero">
-        <div>
-          <p class="eyebrow">Open-source analytical framework</p>
-          <h1>GolfOps shows the work.</h1>
-          <p class="lead">GolfOps is an R package for revenue-management questions at a golf course. Version 0.4.0 organizes the analysis. It does not sell tee times, set prices, or run a course.</p>
-          <div class="actions">
-            <a class="button" href="https://jlocke1979.github.io/golf-revenue-management/">Read the technical documentation</a>
-            <a class="button secondary" href="https://github.com/jlocke1979/golf-revenue-management">View the source on GitHub</a>
-          </div>
+      <header class="hero">
+        <p class="kicker">Open source · Version 0.4.0 · MIT</p>
+        <h1>GolfOps shows the work.</h1>
+        <p class="dek">An R package for capacity, yield, observed rounds, and scenarios. The documentation is the product. There is no login.</p>
+        <div class="actions">
+          <a class="button" href="https://jlocke1979.github.io/golf-revenue-management/">Technical documentation</a>
+          <a class="text-link" href="https://github.com/jlocke1979/golf-revenue-management">Source</a>
         </div>
-        <aside class="note">
-          <p class="eyebrow">Maturity, stated plainly</p>
-          <p>Version 0.4.0. MIT license. One worked public example, Dobson Ranch, plus labeled synthetic examples. Not a commercial SaaS product. Not a finished pricing engine.</p>
-        </aside>
+      </header>
+
+      <section class="section">
+        <h2>What it is for</h2>
+        <p class="narrow">A course has a limited number of starts, a mix of rates, and a year that is not equally busy. GolfOps keeps four things apart: how much play the day could have held, how much was recorded, what those rounds returned, and what a stated assumption does to the arithmetic.</p>
+        <p class="narrow">The worked example is <a href="/research/dobson-ranch/">Dobson Ranch</a>. That file has no tee time, posted rate, or booking timestamp. Scenarios use numbers the user types. Forecasts predict recorded rounds.</p>
       </section>
 
       <section class="section">
-        <div class="section-head">
-          <h2>What problem it investigates</h2>
-          <p>A course has a limited number of starts, a mix of rates, and a year that is not equally busy. GolfOps is built to separate four things that get collapsed in a spreadsheet: how much play the day could have held, how much play was recorded, what revenue those rounds produced, and what a different assumption would do to the arithmetic.</p>
-          <p>The Dobson Ranch file has no tee time, no posted rate, and no booking timestamp. GolfOps keeps those limits visible. Scenarios are accounting illustrations. Forecasts predict observed rounds. They do not estimate golfers who never appeared, and they are not price elasticities.</p>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="supported">
-        <div class="section-head">
-          <h2 id="supported">What version 0.4.0 can do</h2>
-          <p>The published vignettes are the documentation. This page does not replace them.</p>
-        </div>
-        <div class="card-grid two">
-          <article class="card">
-            <h3>Supply and capacity</h3>
-            <p>Daylight utilization, month and weekday patterns, and playable-capacity scenarios that change only when the user states a closure, lost hours, or a weather threshold.</p>
-            <p><a href="https://jlocke1979.github.io/golf-revenue-management/articles/dobson-ranch.html">1.1 Capacity</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/operational-opportunities.html">1.2 Month and weekday</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/weather-and-elasticity.html">1.3 Weather</a></p>
-          </article>
-          <article class="card">
-            <h3>Demand and forecasting</h3>
-            <p>Observed golfer activity, and a chronological forecast of recorded rounds. Training runs through 2024. Calendar 2025 is the holdout. A weekday-and-month model does not meaningfully beat the seasonal baseline on that year.</p>
-            <p><a href="https://jlocke1979.github.io/golf-revenue-management/articles/golfers.html">2.1 Golfer activity</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/demand-forecast.html">2.2 Forecasting observed rounds</a></p>
-          </article>
-          <article class="card">
-            <h3>Revenue and pricing</h3>
-            <p>Historical revenue mix and yield per played round. Posted rate fences are documented from a later guide and are not joined to the historical yield. There is no rate code in the operating extract.</p>
-            <p><a href="https://jlocke1979.github.io/golf-revenue-management/articles/revenue-and-golfers.html">3.1 Revenue</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/dollars-per-golfer.html">3.2 Yield per round</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/correlations-and-relationships.html">3.3 Relationships</a><br>
-            <a href="https://jlocke1979.github.io/golf-revenue-management/articles/rate-fences.html">3.4 Rate fences</a></p>
-          </article>
-          <article class="card">
-            <h3>Scenarios</h3>
-            <p>Inventory valuation and a tournament baseline. Capture rate, discount, and ancillary spending are inputs. Incremental cost is excluded. The result is not lost revenue and not unmet demand.</p>
-            <p><a href="https://jlocke1979.github.io/golf-revenue-management/articles/inventory-valuation.html">4.1 Inventory valuation</a></p>
-          </article>
-        </div>
+        <h2>Contents</h2>
+        <p class="narrow">The articles live on the package site. This page does not repeat them.</p>
+        <ol class="contents">
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/dobson-ranch.html">Capacity and utilization <span>1.1</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/operational-opportunities.html">Month and weekday <span>1.2</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/weather-and-elasticity.html">Weather and playable capacity <span>1.3</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/golfers.html">Golfer activity <span>2.1</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/demand-forecast.html">Forecasting observed rounds <span>2.2</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/revenue-and-golfers.html">Revenue <span>3.1</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/dollars-per-golfer.html">Yield per round <span>3.2</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/rate-fences.html">Rate fences <span>3.4</span></a></li>
+          <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/inventory-valuation.html">Inventory and outings <span>4.1</span></a></li>
+        </ol>
+        <p class="caption">A separate article fits a price association on <a href="https://jlocke1979.github.io/golf-revenue-management/articles/synthetic-price-elasticity.html">labeled synthetic samples</a>. Those samples are not Dobson Ranch.</p>
       </section>
 
       <section class="section">
-        <h2>How this relates to an engagement</h2>
-        <p>Golf Data Unlocked can use GolfOps as the method in a conversation with an operator. An engagement might start from a course’s own export, from a public file, or from a narrower question that does not need the package at all.</p>
-        <p>Installing GolfOps is not a subscription. A link to the documentation is not a contract. If a course’s tee sheet, rate codes, and costs become available, the analysis can go further than version 0.4.0 goes on Dobson Ranch. That further work is a scoped engagement, not a feature already shipped.</p>
-        <p><a href="/services/">Possible engagements</a> · <a href="/research/dobson-ranch/">Dobson Ranch case study</a></p>
-      </section>
-
-      <section class="section">
-        <h2>What this version does not claim</h2>
-        <ul class="list">
-          <li>It does not import foreUP, Lightspeed Golf, or GolfNow. Those names appear only as possible future exports.</li>
-          <li>It does not compare pass products. No pass file is in the Dobson extract.</li>
-          <li>The price-volume function applies a volume change the user types. It does not estimate how golfers respond to price.</li>
-          <li>A separate article fits a log-log price association on <a href="https://jlocke1979.github.io/golf-revenue-management/articles/synthetic-price-elasticity.html">labeled synthetic samples</a>. Those samples are not a Dobson Ranch elasticity.</li>
-          <li>A bundled tee sheet and a spectator-ticket series are synthetic. They are not Dobson operations.</li>
-          <li>Country-club equity, cart GPS, and live scoring are outside this version.</li>
-        </ul>
-        <p class="fine">Package site: <a href="https://jlocke1979.github.io/golf-revenue-management/">jlocke1979.github.io/golf-revenue-management</a>. Source: <a href="https://github.com/jlocke1979/golf-revenue-management">github.com/jlocke1979/golf-revenue-management</a>. License: MIT.</p>
+        <h2>In an engagement</h2>
+        <p class="narrow">Golf Data Unlocked can use GolfOps as the method, start from a course’s own export, or work a narrower question that never needs the package. Installing it is not a subscription. A tee sheet, rate codes, and costs would let the work go further than version 0.4.0 goes on the public file. That further work is scoped when there is a question, not shipped as a feature.</p>
+        <p><a href="/services/">Possible engagements</a></p>
       </section>
     </main>
 
     <footer class="site-footer">
       <div>
-        <strong>Golf Data Unlocked</strong>
-        <p>A golf analytics practice of Data Unlocked LLC.</p>
+        <p class="footer-name">Golf Data Unlocked</p>
+        <p>A practice of Data Unlocked LLC.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/research/dobson-ranch/">Dobson Ranch</a>
-        <a href="/services/">Engagements</a>
+        <a href="https://jlocke1979.github.io/golf-revenue-management/">Documentation</a>
         <a href="/contact/">Contact</a>
-        <a href="https://jlocke1979.github.io/golf-revenue-management/">Technical documentation</a>
       </nav>
     </footer>
   </div>
