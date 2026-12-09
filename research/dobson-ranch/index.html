@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>February plays fuller than July | Dobson Ranch | Golf Data Unlocked</title>
-  <meta name="description" content="A reading of Dobson Ranch from the City of Mesa public file: daylight utilization, realized yield, and a 2025 forecast of observed rounds.">
+  <title>The Economics of a Golf Course | Dobson Ranch | Golf Data Unlocked</title>
+  <meta name="description" content="Demand, capacity, pricing and revenue at Dobson Ranch, Mesa, Arizona. Independent research using City of Mesa public data.">
   <link rel="canonical" href="https://golfdataunlocked.com/research/dobson-ranch/">
-  <meta property="og:title" content="February plays fuller than July">
-  <meta property="og:description" content="Dobson Ranch, read from the City of Mesa daily file. Public data. Not a client engagement.">
+  <meta property="og:title" content="The Economics of a Golf Course">
+  <meta property="og:description" content="Demand, capacity, pricing and revenue at Dobson Ranch, Mesa, Arizona. Independent research using City of Mesa public data.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://golfdataunlocked.com/research/dobson-ranch/">
   <meta name="twitter:card" content="summary">
@@ -34,8 +34,9 @@
     <main id="main">
       <header class="hero">
         <p class="kicker">Dobson Ranch · Mesa, Arizona</p>
-        <h1>February plays fuller than July.</h1>
-        <p class="dek">A municipal course, read from the City of Mesa daily file. Independent research. Dobson Ranch was not a client, and GolfOps did not produce these results.</p>
+        <h1>The Economics of a Golf Course.</h1>
+        <p class="dek">Demand, capacity, pricing and revenue at Dobson Ranch, Mesa, Arizona.</p>
+        <p class="narrow">Independent research using the City of Mesa’s public daily file. Dobson Ranch was not a client. GolfOps was used to analyze that file. It did not produce the course’s operating results.</p>
       </header>
 
       <div class="metrics">
@@ -49,10 +50,10 @@
         </div>
         <div class="stat">
           <strong>24,169</strong>
-          <span>Unused daylight rounds on those days</span>
+          <span>Estimated unused daylight rounds on those days</span>
         </div>
       </div>
-      <p class="caption">About $39 of the $101.99 was the green fee. About $63 was ancillary spending by golfers who already played. Unused daylight is not a count of golfers turned away.</p>
+      <p class="caption">In this file, a round is one golfer. About $39 of the $101.99 was the green fee. About $63 was ancillary spending by golfers who already played. Unused daylight is an estimate from the city’s daylight figure, not unsold tee times or golfers turned away.</p>
 
       <section class="section">
         <h2>The shape of the year</h2>
@@ -82,12 +83,12 @@
           <div class="bar"><b>2024</b><i style="width:97%"></i><em>about $99</em></div>
           <div class="bar now"><b>2025</b><i style="width:100%"></i><em>$102</em></div>
         </div>
-        <p class="caption">Complete years only. 2021 in the file is July through December. 2026 is January through April, which is why that partial year looks richer. Green fees stay the largest slice. Sunday is the fullest weekday, and its green-fee yield is lower than Friday’s. There is no rate code, so that is not identified as a weekend premium. <a href="https://jlocke1979.github.io/golf-revenue-management/articles/dollars-per-golfer.html">Yield article</a>.</p>
+        <p class="caption">These are the years named in the yield article, not every complete year. 2022 and 2025 are complete. 2024 is missing December 10. 2023 is complete and is not shown. 2021 is July through December, and 2026 is January through April, so those partial years are not drawn here. Green fees stay the largest slice. Sunday is the fullest weekday, and its green-fee yield is lower than Friday’s. There is no rate code, so this is not identified as a weekend premium. <a href="https://jlocke1979.github.io/golf-revenue-management/articles/dollars-per-golfer.html">Yield article</a>.</p>
       </section>
 
       <section class="section">
-        <h2>The calendar was enough</h2>
-        <p class="narrow">A weekday-and-month model, trained through 2024, does not beat the seasonal baseline on 2025. Both describe recorded rounds. Neither estimates golfers who never arrived.</p>
+        <h2>The seasonal baseline was enough</h2>
+        <p class="narrow">A weekday-and-month model, trained through 2024, stays within a fraction of a round of the seasonal baseline on 2025. It is slightly closer across all 365 days. On the 354 days with play, the mean absolute errors are the same, and the model’s root mean squared error is slightly higher. Both describe recorded rounds. Neither estimates golfers who never arrived.</p>
         <div class="pair-grid">
           <div>
             <p class="pair-label">All 365 days · mean absolute error</p>
@@ -100,13 +101,13 @@
             <p class="pair-keys"><span>Seasonal baseline</span><span>Weekday and month</span></p>
           </div>
         </div>
-        <p class="caption">Rounds per day. Root mean squared error is 71.7 and 71.4 on all days, and 56.3 and 56.5 on days with play. Weather observed on the forecast day is refused. <a href="https://jlocke1979.github.io/golf-revenue-management/articles/demand-forecast.html">Forecast article</a>.</p>
+        <p class="caption">Rounds per day. Root mean squared error is 71.7 and 71.4 on all days, and 56.3 and 56.5 on days with play. Same-day observed weather is left out. Using the weather of the day being predicted would give the model information it would not have had in advance. <a href="https://jlocke1979.github.io/golf-revenue-management/articles/demand-forecast.html">Forecast article</a>.</p>
       </section>
 
       <section class="section">
-        <h2>Rain, and the days left over</h2>
-        <p class="narrow">On played days with a local gauge reading, dry days dominate: 1,364 of them. Measurable rain is a small sample — 38 days under 1 mm, 61 from 1 to under 5 mm, 50 of 5 mm or more — and the unadjusted mean is lower there. A daily total does not say whether it rained during play. Heat does not change the daylight estimate.</p>
-        <p class="narrow">Beside the played year, 24,169 daylight rounds went unused. Twenty days ran past the estimate, by 840 rounds, and those rounds are not subtracted. Eleven days, October 6–16, have no recorded rounds and 3,480 daylight rounds. They stay out of the priced gap. The file does not say the course was closed.</p>
+        <h2>Rain and unused days</h2>
+        <p class="narrow">On played days with a local gauge reading, 1,364 days were dry. Another 58 were a trace, and the unadjusted average on those days looks like a dry day. Measurable rain is a smaller sample: 38 days under 1 mm, 61 from 1 to under 5 mm, and 50 of 5 mm or more. The unadjusted average is lower on those measurable-rain days. A daily total does not say whether it rained during play. Heat does not change the daylight estimate.</p>
+        <p class="narrow">On the 354 days with play in 2025, an estimated 24,169 daylight rounds went unused. Twenty days ran past the estimate, by 840 rounds, and those rounds are not subtracted. In 2025, October 6–16 had no recorded rounds and an estimated 3,480 daylight rounds. Those days stay out of the priced gap. The file does not say the course was closed.</p>
         <p class="caption"><a href="https://jlocke1979.github.io/golf-revenue-management/articles/weather-and-elasticity.html">Weather article</a></p>
       </section>
 
@@ -147,9 +148,9 @@
         <h2>Limits and sources</h2>
         <div class="table-scroll">
           <table>
-            <caption class="caption">Operating sample and the 2025 inventory, from golfops 0.4.0.</caption>
+            <caption class="caption">Operating sample and the 2025 inventory.</caption>
             <tbody>
-              <tr><th scope="row">Daily series</th><td>July 1, 2021 through April 30, 2026. December 10, 2024 is missing and not filled in.</td></tr>
+              <tr><th scope="row">Daily series</th><td>July 1, 2021 through April 30, 2026. December 10, 2024 is missing and not filled in. December 10, 2004 is a separate one-day row and is left out of this series. April 24, 2022 appears twice, and one copy is kept.</td></tr>
               <tr><th scope="row">File checked October 3, 2026</th><td>1,838 rows, 23 fields, December 10, 2004 through April 30, 2026, 868,646 rounds. Dataset 24g5-hb8k.</td></tr>
               <tr><th scope="row">Grain</th><td>1,766 daily rows. Seventy-two monthly totals, July 2015 through June 2021, are kept out of the daily charts.</td></tr>
               <tr><th scope="row">Zero-round days</th><td>Each October from 2021 through 2025 has 11 consecutive days with no recorded rounds. They are unlabeled.</td></tr>
@@ -166,7 +167,6 @@
           <li><a href="https://jlocke1979.github.io/golf-revenue-management/articles/inventory-valuation.html">Inventory and the outing comparison <span>4.1</span></a></li>
           <li><a href="https://data.mesaaz.gov/Parks-Recreation-and-Community-Facilities/Dobson-Ranch-Golf-Rounds/24g5-hb8k">City of Mesa open data <span>24g5-hb8k</span></a></li>
         </ul>
-        <p class="caption">Figures on this page are redrawn from those published results. The course paper, slides, and video are coursework and are not posted here.</p>
         <p><a class="button" href="/contact/">Discuss a similar question</a></p>
       </section>
     </main>
